@@ -1,0 +1,11 @@
+body {
+    text-align: center;
+}
+
+#pole {
+    background-color: black;
+    border-top: 5px solid #616161;
+    border-bottom: 5px solid #616161;
+}
+
+
